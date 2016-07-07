@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/6808536/eclipse-node-gettextcontent-in-java-1-6-0-20
